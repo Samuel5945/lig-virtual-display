@@ -246,6 +246,11 @@ DEFAULT_CONFIG = """<?xml version='1.0' encoding='utf-8'?>
             <height>2160</height>
             <refresh_rate>60</refresh_rate>
         </resolution>
+        <resolution>
+            <width>2160</width>
+            <height>1440</height>
+            <refresh_rate>60</refresh_rate>
+        </resolution>
     </resolutions>
     <options>
         <CustomEdid>false</CustomEdid>

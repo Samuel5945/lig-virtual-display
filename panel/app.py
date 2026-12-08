@@ -2053,7 +2053,7 @@ class Main(QWidget):
             self._flash("配置缺失", C["warning"])
             self._show_banner("config",
                               "驱动的配置文件不存在（%s）。\n"
-                              "点右侧按钮写入一份默认配置（1 块屏、2560x1440/1080p/4K、60/120/144Hz），"
+                              "点右侧按钮写入一份默认配置（1 块屏、2560x1440/1080p/4K/3:2、60/120/144Hz），"
                               "然后重载驱动。"
                               % (s.get("config_error") or ""), "创建默认配置")
         elif not vd and s.get("physical"):
